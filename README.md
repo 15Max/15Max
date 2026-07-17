@@ -1,4 +1,4 @@
-## Hi there, I am Marta Lucas👋
+## Hi there, I'm Marta 👋
 
 <!--
 **15Max/15Max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Background
