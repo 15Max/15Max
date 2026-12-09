@@ -35,6 +35,16 @@ I am particularly interested in NLP, large language models, knowledge graphs and
 
 </div>
 
+## Selected Projects
+
+| Project | Scope |
+| --- | --- |
+| [**Cardiology Generative AI**](https://github.com/cardiology-gen-ai) | Research on conventional and knowledge graph-based retrieval for cardiology clinical guidelines, including hierarchical document processing, biomedical knowledge graph construction and experimental retrieval evaluation. |
+| **Strategic Production Planning** | Industrial research in collaboration with BeanTech, combining probabilistic modelling, production scenario generation and constraint-based scheduling optimisation. |
+| [**Root RAG**](https://github.com/NicolaCortinovis/ROOT-RAG) | Inspired by our interest in the Root board game, we developed a RAG-based question-answering system for its rulebook and created a custom dataset for retrieval and answer evaluation. |
+| [**Finer-CAM**](https://github.com/15Max/FinerCAM) | Implementation and evaluation of Finer-CAM for fine-grained image classification, comparing visual explanations with Grad-CAM on the Stanford Dogs dataset. |
+| [**PageRank**](https://github.com/15Max/PageRank) | Implementation of standard, topic-specific and personalised PageRank on a Wikipedia web graph, using GraphBLAS for efficient computation. |
+| [**Mobile Phones Data Analysis**](https://github.com/Nefasto1/Statistical-Methods-Final-Project/blob/main/REPORT_final.pdf) | Exploratory data analysis and smartphone price prediction in R, comparing generalised linear models (GLMs), generalised additive models (GAMs) and tree-based methods. |
 
 
 
